@@ -1,7 +1,37 @@
 ## Introduction
 
-간단한 서비스 소개
 
-서비스를 만들게 된 이유
+### 서비스를 만들게 된 이유
 
-팀원별 소감 정리
+### 팀원별 소감
+**[FE]**
+<details>
+<summary>김소라</summary>
+내용
+</details>
+
+<details>
+<summary>손수빈</summary>
+내용
+</details>
+
+<details>
+<summary>신나현</summary>
+내용
+</details>
+
+**[BE]**
+<details>
+<summary>신대경</summary>
+내용
+</details>
+
+<details>
+<summary>양건모</summary>
+내용
+</details>
+
+<details>
+<summary>조대희</summary>
+내용
+</details>
