@@ -1,1 +1,1 @@
-미팅 내용 정리
+## GAMETO Meeting Notes
