@@ -1,1 +1,1 @@
-API 명세서 내용 작성
+## GAMETO API Document
