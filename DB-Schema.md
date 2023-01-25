@@ -1,1 +1,1 @@
-ERD 작성
+## GAMETO DB Schema
