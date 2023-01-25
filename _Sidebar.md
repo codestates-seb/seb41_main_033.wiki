@@ -1,7 +1,7 @@
 [Home](https://github.com/codestates-seb/seb41_main_033/wiki)
 
 Team
-- [Team Rule](https://github.com/codestates-seb/seb41_main_033/wiki/Rule)
+- [Team Rule](https://github.com/codestates-seb/seb41_main_033/wiki/Team Rule)
 - [Tech Stack](https://github.com/codestates-seb/seb41_main_033/wiki/Tech-Stack)
 - [Meeting Notes](https://github.com/codestates-seb/seb41_main_033/wiki/Meeting-Notes)
 - [Worklog](https://github.com/codestates-seb/seb41_main_033/wiki/Worklog)
