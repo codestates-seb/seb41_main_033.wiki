@@ -1,2 +1,1 @@
 ## GAMETO Tech Stacks
-***
