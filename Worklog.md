@@ -1,1 +1,1 @@
-워크로그 상세 작성
+## GAMETO Worklogs
