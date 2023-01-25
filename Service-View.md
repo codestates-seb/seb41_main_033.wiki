@@ -1,1 +1,1 @@
-서비스 이용 view 작성 (gif?)
+## Service View
