@@ -1,1 +1,2 @@
-기술 스택(단순 이미지 or cloudfront)
+## GAMETO Tech Stacks
+***
