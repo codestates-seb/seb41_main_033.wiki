@@ -81,8 +81,9 @@
   3. 팔로우, 회원 좋아요, 차단 구현
      * Follow, MemberLike, Block API 추가
      * Follow, MemberLike, Block Business Logic 구현
-     * Header로 받아오는 AccessToken을 @AuthenticationPrincipal을 이용하여 현재 화면을 보고 있는 회원의 정보를 추출,
-       그것을 이용하여 response에 화면을 보고 있는 회원이 팔로우, 좋아요, 차단을 했는 지의 Status 값을 주도록 설정
+     * Header로 받아오는 AccessToken을 @AuthenticationPrincipal을 이용하여 
+       현재 화면을 보고 있는 회원의 정보를 추출, 그것을 이용하여 response에 화면을 보고 있는 회원이 
+       팔로우, 좋아요, 차단을 했는 지의 Status 값을 주도록 설정
      * 회원 자신만 차단한 회원의 목록을 볼 수 있도록 API 및 Business Logic 구현
      * 회원 탈퇴 시 해당 회원의 팔로우, 좋아요, 차단 리스트를 삭제하도록 Business Logic 개선
      * 차단 시 팔로우와 회원 좋아요가 취소되도록 개선
