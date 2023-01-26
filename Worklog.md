@@ -80,7 +80,7 @@
      * Redis를 이용하여 로그아웃 시 토큰을 만료시간이 충족되기 전에 삭제할 수 있도록 변경
   3. 팔로우, 회원 좋아요, 차단 구현
      * Follow, MemberLike, Block API 추가
-     * Follow, MemberLike, Block Business Logic 구
+     * Follow, MemberLike, Block Business Logic 구현
      * Header로 받아오는 AccessToken을 @AuthenticationPrincipal을 이용하여 현재 화면을 보고 있는 회원의 정보를 추출, 
        그것을 이용하여 response에 화면을 보고 있는 회원이 팔로우, 좋아요, 차단을 했는 지의 Status 값을 주도록 설정
      * 회원 자신만 차단한 회원의 목록을 볼 수 있도록 API 및 Business Logic 구현
